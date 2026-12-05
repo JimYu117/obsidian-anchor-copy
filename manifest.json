@@ -1,0 +1,9 @@
+{
+	"id": "anchor-copy",
+	"name": "Anchor Copy",
+	"version": "0.2.0",
+	"minAppVersion": "1.5.0",
+	"description": "Copy a block or heading's link target (e.g. note.md#^id) for use with Cmd+K, generating a block ID when missing.",
+	"author": "jim",
+	"isDesktopOnly": false
+}
